@@ -14,3 +14,7 @@ SIMULAZIONE TOCCO
 
 
  collegare un piedino dello Xiao per simulare il tocco sul simbolo finder, e poi leggo il led sotto a sole e Luna per stabire se siamo in modalità giorno o notte e in funzione di queste intervrnire
+
+
+ LEGGERE LO STATO
+ 
